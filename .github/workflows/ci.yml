@@ -1,5 +1,10 @@
 name: ci
 on: [push, pull_request]
+
+# Least privilege: these jobs only read the code.
+permissions:
+  contents: read
+
 jobs:
   rust:
     runs-on: ubuntu-latest
